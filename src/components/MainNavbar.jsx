@@ -1,4 +1,3 @@
-// src/components/MainNavbar.jsx
 import React from "react";
 import { Navbar, Nav, Container } from "react-bootstrap";
 import "../styles/navbar.css";
@@ -13,18 +12,18 @@ function MainNavbar({ activeSection, onChangeSection }) {
   return (
     <Navbar expand="lg" bg="dark" variant="dark" className="custom-navbar">
       <Container>
+
+        {/* BRAND */}
         <Navbar.Brand
           href="#home"
           onClick={(e) => handleClick("home", e)}
           className="d-flex align-items-center brand-wrapper"
         >
-          {/* CAJA CON BACKGROUND EN VEZ DE IMG */}
           <div
             className="brand-logo"
             style={{ backgroundImage: `url(${logo})` }}
           />
 
-          {/* TEXTO SOLO EN PANTALLAS ≥ sm */}
           <span className="brand-text d-none d-sm-inline ms-2">
             Naty Salles · mkp & peinados
           </span>
@@ -34,6 +33,7 @@ function MainNavbar({ activeSection, onChangeSection }) {
 
         <Navbar.Collapse id="main-navbar">
           <Nav className="ms-auto">
+
             <Nav.Link
               href="#home"
               onClick={(e) => handleClick("home", e)}
@@ -41,6 +41,7 @@ function MainNavbar({ activeSection, onChangeSection }) {
             >
               Inicio
             </Nav.Link>
+
             <Nav.Link
               href="#blog"
               onClick={(e) => handleClick("blog", e)}
@@ -48,13 +49,24 @@ function MainNavbar({ activeSection, onChangeSection }) {
             >
               Blog & Tips
             </Nav.Link>
+
             <Nav.Link
-              href="#galeria"
-              onClick={(e) => handleClick("galeria", e)}
-              className={activeSection === "galeria" ? "active" : ""}
+              href="#GalleryPage"
+              onClick={(e) => handleClick("GalleryPage", e)}
+              className={activeSection === "GalleryPage" ? "GalleryPage" : ""}
             >
               Galería
             </Nav.Link>
+
+            {/* ⭐ NUEVO ITEM: CATALOGO */}
+            <Nav.Link
+              href="#catalogo"
+              onClick={(e) => handleClick("catalogo", e)}
+              className={activeSection === "catalogo" ? "active" : ""}
+            >
+              Catálogo
+            </Nav.Link>
+
           </Nav>
         </Navbar.Collapse>
       </Container>

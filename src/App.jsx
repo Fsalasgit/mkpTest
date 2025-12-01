@@ -1,39 +1,35 @@
-// src/App.jsx
 import React, { useState } from "react";
 import MainNavbar from "./components/MainNavbar";
-import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Blog from "./pages/Blog";
 import GalleryPage from "./pages/GalleryPage";
+import Catalogo from "./pages/Catalogo"; // 👈 nuevo
 
 function App() {
-  const [activeSection, setActiveSection] = useState("home");
+  const [section, setSection] = useState("home");
 
   const renderSection = () => {
-    switch (activeSection) {
+    switch (section) {
+      case "home":
+        return <Home />;
       case "blog":
         return <Blog />;
-      case "galeria":
+      case "GalleryPage":
         return <GalleryPage />;
-      case "home":
+      case "catalogo":       // 👈 nuevo
+        return <Catalogo />;
       default:
         return <Home />;
     }
   };
 
   return (
-    <div className="app-root">
-      <MainNavbar
-        activeSection={activeSection}
-        onChangeSection={(section) => {
-          setActiveSection(section);
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }}
-      />
-      <main className="main-content">{renderSection()}</main>
-      <Footer />
-    </div>
+    <>
+      <MainNavbar activeSection={section} onChangeSection={setSection} />
+      {renderSection()}
+    </>
   );
 }
 
 export default App;
+
