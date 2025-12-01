@@ -1,0 +1,71 @@
+/* HOME / HERO */
+
+.section-hero {
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+}
+
+.hero-subtitle {
+  color: #9ca3af;
+  font-size: 0.98rem;
+  max-width: 32rem;
+}
+
+.hero-card {
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  background: radial-gradient(
+      circle at top left,
+      rgba(236, 72, 153, 0.15),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(56, 189, 248, 0.15),
+      transparent 55%
+    ),
+    #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  position: relative;
+  color: #f9fafb;
+}
+
+.hero-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(248, 250, 252, 0.1);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero-card-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-card-text {
+  font-size: 0.95rem;
+  color: #e5e7eb;
+}
+
+.hero-card-meta {
+  font-size: 0.85rem;
+  color: #c4b5fd;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .hero-card {
+    margin-top: 1rem;
+  }
+}

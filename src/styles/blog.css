@@ -1,0 +1,87 @@
+/* BLOG */
+
+.blog-card {
+  background: #020617;
+  border-radius: 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.blog-video-wrapper iframe {
+  border: none;
+}
+
+.blog-card-body {
+  padding: 1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-category {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f97316;
+}
+
+.blog-title {
+  font-size: 1.1rem;
+  margin-top: 0.25rem;
+}
+
+.blog-excerpt {
+  margin-top: 0.4rem;
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.blog-products-title {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.blog-products-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 0.9rem;
+}
+
+.blog-products-list li a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.blog-date {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.blog-transcript summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #e5e7eb;
+}
+
+.blog-transcript p {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
+
+
+/* instagram incrustado */
+
+.blog-embed-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.instagram-media {
+  border-radius: 16px !important;
+}
+

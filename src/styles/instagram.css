@@ -1,0 +1,78 @@
+/* Marco general del embed */
+.ig-embed-frame {
+  position: relative;
+  width: 100%;
+  max-width: 380px;         /* forzamos layout (tipo mobile) */
+  margin: 0 auto;
+}
+
+/* Contenedor que recorta el embed */
+.ig-embed-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  max-height: 520px;        /* ajustá este valor si querés cortar más o menos */
+}
+
+/* Forzamos al bloque de Instagram a respetar el ancho */
+.ig-embed-wrapper .instagram-media {
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 380px !important;
+}
+
+/* Capa que capta el click y muestra el CTA */
+.ig-click-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* transparente al principio, aparece al hover en desktop */
+  background: rgba(0, 0, 0, 0.0);
+  text-decoration: none;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+/* Botón visual tipo Instagram */
+.ig-overlay-button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* En desktop: aparece al pasar el mouse */
+.ig-embed-frame:hover .ig-click-overlay {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.ig-embed-frame:hover .ig-overlay-button {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* En mobile no hay hover, así que dejamos el botón siempre visible pero sin fondo oscuro */
+@media (max-width: 576px) {
+  .ig-click-overlay {
+    background: transparent;
+  }
+
+  .ig-overlay-button {
+    opacity: 1;
+    transform: translateY(0);
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .ig-embed-wrapper {
+    max-height: 480px;  /* podés jugar con esto en celus */
+  }
+}
+

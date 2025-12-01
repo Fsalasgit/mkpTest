@@ -1,0 +1,39 @@
+/* LAYOUT GENERAL, SECCIONES, CONTENEDORES */
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1 0 auto;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-header h2 {
+  font-size: clamp(1.8rem, 3vw, 2.2rem);
+  margin-bottom: 0.75rem;
+}
+
+.section-header p {
+  max-width: 40rem;
+  margin: 0 auto;
+  color: #9ca3af;
+}
+
+/* Responsive extra */
+
+@media (max-width: 768px) {
+  .section {
+    padding: 2.5rem 0;
+  }
+}
