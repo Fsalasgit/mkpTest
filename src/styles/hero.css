@@ -1,71 +1,139 @@
-/* HOME / HERO */
-
-.section-hero {
-  padding-top: 4rem;
-  padding-bottom: 3rem;
+/* Logo flotante de fondo */
+.hero-logo-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.08;
+  /* Ajustá el path si tu logo está en otra ruta */
+  background-image: url("/logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: min(60vh, 60vw);
+  filter: blur(1px);
 }
 
+/* Para que el contenido no se pegue al borde */
+.section {
+  padding: 4rem 0;
+}
+
+.section-hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Hero existente + ajustes suaves */
 .hero-title {
   font-size: clamp(2rem, 3vw, 2.6rem);
   font-weight: 700;
-  margin-bottom: 0.7rem;
+  color: #f9fafb;
 }
 
 .hero-subtitle {
+  margin-top: 1rem;
+  font-size: 0.95rem;
   color: #9ca3af;
-  font-size: 0.98rem;
   max-width: 32rem;
 }
 
 .hero-card {
+  background: rgba(15, 23, 42, 0.9);
   border-radius: 1.5rem;
-  padding: 1.5rem;
-  background: radial-gradient(
-      circle at top left,
-      rgba(236, 72, 153, 0.15),
-      transparent 55%
-    ),
-    radial-gradient(
-      circle at bottom right,
-      rgba(56, 189, 248, 0.15),
-      transparent 55%
-    ),
-    #0f172a;
+  padding: 1.5rem 1.8rem;
   border: 1px solid rgba(148, 163, 184, 0.4);
-  position: relative;
-  color: #f9fafb;
 }
 
 .hero-badge {
-  position: absolute;
-  top: 1rem;
-  right: 1.2rem;
-  padding: 0.25rem 0.8rem;
+  display: inline-flex;
+  padding: 0.25rem 0.7rem;
   border-radius: 999px;
-  background: rgba(248, 250, 252, 0.1);
-  font-size: 0.75rem;
-  text-transform: uppercase;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  margin-bottom: 0.75rem;
 }
 
 .hero-card-title {
   font-size: 1.3rem;
-  margin-bottom: 0.5rem;
-}
-
-.hero-card-text {
-  font-size: 0.95rem;
+  font-weight: 600;
   color: #e5e7eb;
 }
 
-.hero-card-meta {
-  font-size: 0.85rem;
-  color: #c4b5fd;
-  margin-top: 0.75rem;
+.hero-card-text {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #9ca3af;
 }
 
-@media (max-width: 768px) {
-  .hero-card {
-    margin-top: 1rem;
-  }
+.hero-card-meta {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #a5b4fc;
+}
+
+/* Sección cursos */
+.section-cursos {
+  background: radial-gradient(circle at top, #0f172a 0, #020617 55%);
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: #9ca3af;
+  max-width: 34rem;
+}
+
+/* Cards de cursos */
+.curso-card {
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: 1.3rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.curso-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.curso-desc {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  min-height: 4.5em;
+}
+
+.curso-meta {
+  font-size: 0.8rem;
+  margin-bottom: 0.2rem;
+  color: #c4b5fd;
+}
+
+.curso-meta.muted {
+  color: #6b7280;
+}
+
+.curso-btn {
+  background: #22c55e;
+  border-color: #22c55e;
+}
+
+.curso-btn:hover {
+  background: #16a34a;
+  border-color: #16a34a;
 }

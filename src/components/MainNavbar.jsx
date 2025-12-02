@@ -52,8 +52,8 @@ function MainNavbar({ activeSection, onChangeSection }) {
 
             <Nav.Link
               href="#GalleryPage"
-              onClick={(e) => handleClick("GalleryPage", e)}
-              className={activeSection === "GalleryPage" ? "GalleryPage" : ""}
+              onClick={(e) => handleClick("gallery", e)}
+              className={activeSection === "gallery" ? "GalleryPage" : ""}
             >
               Galería
             </Nav.Link>

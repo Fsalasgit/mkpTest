@@ -1,7 +1,8 @@
+// useCatalogoProductos.js
 import { useEffect, useState } from "react";
 
 const API_URL =
-  "https://script.google.com/macros/s/AKfycbyWTiXlCCBCvFRQNTd5RGWcd8649R1ma2WpF6MVRUuz0zH8PdCBosKeH7WtfhoGcCI/exec"; // 👈 pegá aquí tu /exec
+  "https://script.google.com/macros/s/AKfycbwW389b64mLnR9yfYRlnewAhfVjf3cdtexrKRV9yQPCCoFgxHBDAuw10-XK39xDb6jZ/exec";
 
 export function useCatalogoProductos() {
   const [productos, setProductos] = useState([]);
@@ -16,7 +17,6 @@ export function useCatalogoProductos() {
         if (!res.ok) throw new Error("Error HTTP " + res.status);
 
         const data = await res.json();
-        // la API devolvía: { updatedAt, items }
         setProductos(data.items || []);
       } catch (err) {
         console.error(err);
